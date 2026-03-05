@@ -1,0 +1,660 @@
+{
+  "notes": [
+    {
+      "path": "20_Research/Papers/图学习/DyGnROLE.md",
+      "filename": "DyGnROLE.md",
+      "short_name": "DyGnROLE",
+      "path_str": "20_Research/Papers/图学习/DyGnROLE.md",
+      "title": "DyGnROLE: Modeling Asymmetry in Dynamic Graphs with Node-Role-Oriented Latent Encoding",
+      "tags": [
+        "论文笔记",
+        "图学习",
+        "Dynamic-Graph",
+        "Temporal-Graph",
+        "Contrastive-Learning",
+        "Transformer",
+        "Self-Supervised-Learning",
+        "Role-Disentanglement"
+      ],
+      "title_keywords": [
+        "DyGnROLE",
+        "Node-Role-Oriented"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "图学习",
+        "Dynamic-Graph",
+        "Temporal-Graph",
+        "Contrastive-Learning",
+        "Transformer",
+        "Role-Disentanglement"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/图学习/GRAPHITE.md",
+      "filename": "GRAPHITE.md",
+      "short_name": "GRAPHITE",
+      "path_str": "20_Research/Papers/图学习/GRAPHITE.md",
+      "title": "Graph Homophily Booster: Reimagining the Role of Discrete Features in Heterophilic Graph Learning (GRAPHITE)",
+      "tags": [
+        "Graph-Neural-Networks",
+        "Heterophilic-Graphs",
+        "Graph-Transformation",
+        "Homophily",
+        "Message-Passing",
+        "Node-Classification"
+      ],
+      "title_keywords": [],
+      "tag_keywords": [
+        "Heterophilic-Graphs",
+        "Graph-Transformation",
+        "Homophily",
+        "Message-Passing",
+        "Node-Classification"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/多模态技术/MoD-DPO.md",
+      "filename": "MoD-DPO.md",
+      "short_name": "MoD-DPO",
+      "path_str": "20_Research/Papers/多模态技术/MoD-DPO.md",
+      "title": "MoD-DPO: Towards Mitigating Cross-modal Hallucinations in Omni LLMs using Modality Decoupled Preference Optimization",
+      "tags": [
+        "论文笔记",
+        "多模态",
+        "DPO",
+        "Hallucination",
+        "CVPR-2026"
+      ],
+      "title_keywords": [
+        "MoD-DPO"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "多模态",
+        "DPO",
+        "Hallucination",
+        "CVPR-2026"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/GraphRAG/PR2.md",
+      "filename": "PR2.md",
+      "short_name": "PR2",
+      "path_str": "20_Research/Papers/GraphRAG/PR2.md",
+      "title": "PR2: Learning to Reason for Multi-Step Retrieval of Personal Context in Personalized Question Answering",
+      "tags": [
+        "Personalization",
+        "Retrieval-Augmented Reasoning",
+        "Reinforcement Learning",
+        "GRPO",
+        "Multi-Step Retrieval",
+        "Personalized QA",
+        "LaMP"
+      ],
+      "title_keywords": [
+        "PR2",
+        "Multi-Step"
+      ],
+      "tag_keywords": [
+        "Personalization",
+        "GRPO",
+        "Multi-Step Retrieval",
+        "Personalized QA",
+        "LaMP"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/GraphRAG/RAG_Fusion.md",
+      "filename": "RAG_Fusion.md",
+      "short_name": "RAG_Fusion",
+      "path_str": "20_Research/Papers/GraphRAG/RAG_Fusion.md",
+      "title": "Scaling Retrieval Augmented Generation with RAG Fusion: Lessons from an Industry Deployment",
+      "tags": [
+        "RAG",
+        "Retrieval Fusion",
+        "RRF",
+        "Re-ranking",
+        "Production Systems",
+        "Enterprise RAG",
+        "Information Retrieval",
+        "Industry Deployment"
+      ],
+      "title_keywords": [],
+      "tag_keywords": [
+        "RAG",
+        "Retrieval Fusion",
+        "RRF",
+        "Re-ranking",
+        "Production Systems",
+        "Enterprise RAG",
+        "Industry Deployment"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/大模型/TikZilla.md",
+      "filename": "TikZilla.md",
+      "short_name": "TikZilla",
+      "path_str": "20_Research/Papers/大模型/TikZilla.md",
+      "title": "TikZilla: Scaling Text-to-TikZ with High-Quality Data and Reinforcement Learning",
+      "tags": [
+        "论文笔记",
+        "大模型",
+        "LLM",
+        "Reinforcement-Learning",
+        "Code-Generation",
+        "TikZ"
+      ],
+      "title_keywords": [
+        "TikZilla",
+        "High-Quality"
+      ],
+      "tag_keywords": [
+        "论文笔记",
+        "大模型",
+        "LLM",
+        "Code-Generation",
+        "TikZ"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/大模型/Compact_Prompting.md",
+      "filename": "Compact_Prompting.md",
+      "short_name": "Compact_Prompting",
+      "path_str": "20_Research/Papers/大模型/Compact_Prompting.md",
+      "title": "Compact Prompting in Instruction-tuned LLMs for Joint Argumentative Component Detection",
+      "tags": [
+        "论文笔记",
+        "大模型",
+        "LLM",
+        "Instruction-Tuning",
+        "Argument-Mining",
+        "COLM-2026"
+      ],
+      "title_keywords": [],
+      "tag_keywords": [
+        "论文笔记",
+        "大模型",
+        "LLM",
+        "Instruction-Tuning",
+        "Argument-Mining",
+        "COLM-2026"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体/MultiVer.md",
+      "filename": "MultiVer.md",
+      "short_name": "MultiVer",
+      "path_str": "20_Research/Papers/智能体/MultiVer.md",
+      "title": "MultiVer: Zero-Shot Multi-Agent Vulnerability Detection",
+      "tags": [
+        "Multi-Agent",
+        "Vulnerability-Detection",
+        "Zero-Shot",
+        "Ensemble-Voting",
+        "Software-Security",
+        "LLM-Agent",
+        "Code-Analysis"
+      ],
+      "title_keywords": [
+        "MultiVer",
+        "Zero-Shot",
+        "Multi-Agent"
+      ],
+      "tag_keywords": [
+        "Multi-Agent",
+        "Zero-Shot",
+        "Ensemble-Voting",
+        "Software-Security",
+        "LLM-Agent",
+        "Code-Analysis"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体/MAS-ProVe.md",
+      "filename": "MAS-ProVe.md",
+      "short_name": "MAS-ProVe",
+      "path_str": "20_Research/Papers/智能体/MAS-ProVe.md",
+      "title": "MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems",
+      "tags": [
+        "Multi-Agent Systems",
+        "Process Verification",
+        "LLM-as-a-Judge",
+        "Reward Models",
+        "Process Reward Models",
+        "Reasoning",
+        "Empirical Study"
+      ],
+      "title_keywords": [
+        "MAS-ProVe",
+        "Multi-Agent"
+      ],
+      "tag_keywords": [
+        "Multi-Agent Systems",
+        "Process Verification",
+        "LLM-as-a-Judge",
+        "Reward Models",
+        "Reasoning",
+        "Empirical Study"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体/MATA.md",
+      "filename": "MATA.md",
+      "short_name": "MATA",
+      "path_str": "20_Research/Papers/智能体/MATA.md",
+      "title": "MATA: Multi-Agent Framework for Reliable and Flexible Table Question Answering",
+      "tags": [
+        "Multi-Agent",
+        "TableQA",
+        "Reasoning",
+        "LLM-Efficiency",
+        "Small-Language-Models",
+        "Code-Generation"
+      ],
+      "title_keywords": [
+        "MATA",
+        "Multi-Agent"
+      ],
+      "tag_keywords": [
+        "Multi-Agent",
+        "TableQA",
+        "Reasoning",
+        "LLM-Efficiency",
+        "Code-Generation"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md",
+      "filename": "A_Multi-Agent_Framework_for_Medical_AI.md",
+      "short_name": "A_Multi-Agent_Framework_for_Medical_AI",
+      "path_str": "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md",
+      "title": "A Multi-Agent Framework for Medical AI: Leveraging Fine-Tuned GPT, LLaMA, and DeepSeek R1 for Evidence-Based and Bias-Aware Clinical Query Processing",
+      "tags": [
+        "Multi-Agent",
+        "Medical-AI",
+        "LLM-Fine-Tuning",
+        "Evidence-Retrieval",
+        "Uncertainty-Estimation",
+        "Bias-Detection",
+        "RAG",
+        "Clinical-QA"
+      ],
+      "title_keywords": [
+        "Multi-Agent",
+        "Fine-Tuned",
+        "Evidence-Based",
+        "Bias-Aware"
+      ],
+      "tag_keywords": [
+        "Multi-Agent",
+        "Medical-AI",
+        "LLM-Fine-Tuning",
+        "Evidence-Retrieval",
+        "Bias-Detection",
+        "RAG",
+        "Clinical-QA"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体/TraceSIR.md",
+      "filename": "TraceSIR.md",
+      "short_name": "TraceSIR",
+      "path_str": "20_Research/Papers/智能体/TraceSIR.md",
+      "title": "TraceSIR: A Multi-Agent Framework for Structured Analysis and Reporting of Agentic Execution Traces",
+      "tags": [
+        "Agent",
+        "Trace Analysis",
+        "Multi-Agent System",
+        "Debugging",
+        "Root Cause Analysis",
+        "Benchmark",
+        "Report Generation"
+      ],
+      "title_keywords": [
+        "TraceSIR",
+        "Multi-Agent"
+      ],
+      "tag_keywords": [
+        "Agent",
+        "Trace Analysis",
+        "Multi-Agent System",
+        "Debugging",
+        "Root Cause Analysis",
+        "Benchmark",
+        "Report Generation"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/智能体/Agent_Primitives.md",
+      "filename": "Agent_Primitives.md",
+      "short_name": "Agent_Primitives",
+      "path_str": "20_Research/Papers/智能体/Agent_Primitives.md",
+      "title": "Agent Primitives: Reusable Latent Building Blocks for Multi-Agent Systems",
+      "tags": [
+        "Multi-Agent-Systems",
+        "KV-Cache",
+        "LLM-Agents",
+        "Latent-Communication",
+        "Reusable-Primitives"
+      ],
+      "title_keywords": [
+        "Agent Primitives",
+        "Multi-Agent"
+      ],
+      "tag_keywords": [
+        "Multi-Agent-Systems",
+        "KV-Cache",
+        "LLM-Agents",
+        "Latent-Communication",
+        "Reusable-Primitives"
+      ]
+    },
+    {
+      "path": "20_Research/Papers/大模型/TikZilla/images/index.md",
+      "filename": "index.md",
+      "short_name": "index",
+      "path_str": "20_Research/Papers/大模型/TikZilla/images/index.md",
+      "title": "index",
+      "tags": [],
+      "title_keywords": [],
+      "tag_keywords": []
+    },
+    {
+      "path": "20_Research/Papers/大模型/MoD-DPO/images/index.md",
+      "filename": "index.md",
+      "short_name": "index",
+      "path_str": "20_Research/Papers/大模型/MoD-DPO/images/index.md",
+      "title": "index",
+      "tags": [],
+      "title_keywords": [],
+      "tag_keywords": []
+    },
+    {
+      "path": "20_Research/Papers/大模型/Compact_Prompting/images/index.md",
+      "filename": "index.md",
+      "short_name": "index",
+      "path_str": "20_Research/Papers/大模型/Compact_Prompting/images/index.md",
+      "title": "index",
+      "tags": [],
+      "title_keywords": [],
+      "tag_keywords": []
+    }
+  ],
+  "keyword_to_notes": {
+    "dygnrole": [
+      "20_Research/Papers/图学习/DyGnROLE.md"
+    ],
+    "node-role-oriented": [
+      "20_Research/Papers/图学习/DyGnROLE.md"
+    ],
+    "论文笔记": [
+      "20_Research/Papers/图学习/DyGnROLE.md",
+      "20_Research/Papers/多模态技术/MoD-DPO.md",
+      "20_Research/Papers/大模型/TikZilla.md",
+      "20_Research/Papers/大模型/Compact_Prompting.md"
+    ],
+    "图学习": [
+      "20_Research/Papers/图学习/DyGnROLE.md"
+    ],
+    "dynamic-graph": [
+      "20_Research/Papers/图学习/DyGnROLE.md"
+    ],
+    "temporal-graph": [
+      "20_Research/Papers/图学习/DyGnROLE.md"
+    ],
+    "contrastive-learning": [
+      "20_Research/Papers/图学习/DyGnROLE.md"
+    ],
+    "transformer": [
+      "20_Research/Papers/图学习/DyGnROLE.md"
+    ],
+    "role-disentanglement": [
+      "20_Research/Papers/图学习/DyGnROLE.md"
+    ],
+    "heterophilic-graphs": [
+      "20_Research/Papers/图学习/GRAPHITE.md"
+    ],
+    "graph-transformation": [
+      "20_Research/Papers/图学习/GRAPHITE.md"
+    ],
+    "homophily": [
+      "20_Research/Papers/图学习/GRAPHITE.md"
+    ],
+    "message-passing": [
+      "20_Research/Papers/图学习/GRAPHITE.md"
+    ],
+    "node-classification": [
+      "20_Research/Papers/图学习/GRAPHITE.md"
+    ],
+    "graphite": [
+      "20_Research/Papers/图学习/GRAPHITE.md"
+    ],
+    "mod-dpo": [
+      "20_Research/Papers/多模态技术/MoD-DPO.md"
+    ],
+    "多模态": [
+      "20_Research/Papers/多模态技术/MoD-DPO.md"
+    ],
+    "dpo": [
+      "20_Research/Papers/多模态技术/MoD-DPO.md"
+    ],
+    "hallucination": [
+      "20_Research/Papers/多模态技术/MoD-DPO.md"
+    ],
+    "cvpr-2026": [
+      "20_Research/Papers/多模态技术/MoD-DPO.md"
+    ],
+    "pr2": [
+      "20_Research/Papers/GraphRAG/PR2.md"
+    ],
+    "multi-step": [
+      "20_Research/Papers/GraphRAG/PR2.md"
+    ],
+    "personalization": [
+      "20_Research/Papers/GraphRAG/PR2.md"
+    ],
+    "grpo": [
+      "20_Research/Papers/GraphRAG/PR2.md"
+    ],
+    "multi-step retrieval": [
+      "20_Research/Papers/GraphRAG/PR2.md"
+    ],
+    "personalized qa": [
+      "20_Research/Papers/GraphRAG/PR2.md"
+    ],
+    "lamp": [
+      "20_Research/Papers/GraphRAG/PR2.md"
+    ],
+    "rag": [
+      "20_Research/Papers/GraphRAG/RAG_Fusion.md",
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md"
+    ],
+    "retrieval fusion": [
+      "20_Research/Papers/GraphRAG/RAG_Fusion.md"
+    ],
+    "rrf": [
+      "20_Research/Papers/GraphRAG/RAG_Fusion.md"
+    ],
+    "re-ranking": [
+      "20_Research/Papers/GraphRAG/RAG_Fusion.md"
+    ],
+    "production systems": [
+      "20_Research/Papers/GraphRAG/RAG_Fusion.md"
+    ],
+    "enterprise rag": [
+      "20_Research/Papers/GraphRAG/RAG_Fusion.md"
+    ],
+    "industry deployment": [
+      "20_Research/Papers/GraphRAG/RAG_Fusion.md"
+    ],
+    "rag_fusion": [
+      "20_Research/Papers/GraphRAG/RAG_Fusion.md"
+    ],
+    "tikzilla": [
+      "20_Research/Papers/大模型/TikZilla.md"
+    ],
+    "high-quality": [
+      "20_Research/Papers/大模型/TikZilla.md"
+    ],
+    "大模型": [
+      "20_Research/Papers/大模型/TikZilla.md",
+      "20_Research/Papers/大模型/Compact_Prompting.md"
+    ],
+    "llm": [
+      "20_Research/Papers/大模型/TikZilla.md",
+      "20_Research/Papers/大模型/Compact_Prompting.md"
+    ],
+    "code-generation": [
+      "20_Research/Papers/大模型/TikZilla.md",
+      "20_Research/Papers/智能体/MATA.md"
+    ],
+    "tikz": [
+      "20_Research/Papers/大模型/TikZilla.md"
+    ],
+    "instruction-tuning": [
+      "20_Research/Papers/大模型/Compact_Prompting.md"
+    ],
+    "argument-mining": [
+      "20_Research/Papers/大模型/Compact_Prompting.md"
+    ],
+    "colm-2026": [
+      "20_Research/Papers/大模型/Compact_Prompting.md"
+    ],
+    "compact_prompting": [
+      "20_Research/Papers/大模型/Compact_Prompting.md"
+    ],
+    "multiver": [
+      "20_Research/Papers/智能体/MultiVer.md"
+    ],
+    "zero-shot": [
+      "20_Research/Papers/智能体/MultiVer.md"
+    ],
+    "multi-agent": [
+      "20_Research/Papers/智能体/MultiVer.md",
+      "20_Research/Papers/智能体/MAS-ProVe.md",
+      "20_Research/Papers/智能体/MATA.md",
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md",
+      "20_Research/Papers/智能体/TraceSIR.md",
+      "20_Research/Papers/智能体/Agent_Primitives.md"
+    ],
+    "ensemble-voting": [
+      "20_Research/Papers/智能体/MultiVer.md"
+    ],
+    "software-security": [
+      "20_Research/Papers/智能体/MultiVer.md"
+    ],
+    "llm-agent": [
+      "20_Research/Papers/智能体/MultiVer.md"
+    ],
+    "code-analysis": [
+      "20_Research/Papers/智能体/MultiVer.md"
+    ],
+    "mas-prove": [
+      "20_Research/Papers/智能体/MAS-ProVe.md"
+    ],
+    "multi-agent systems": [
+      "20_Research/Papers/智能体/MAS-ProVe.md"
+    ],
+    "process verification": [
+      "20_Research/Papers/智能体/MAS-ProVe.md"
+    ],
+    "llm-as-a-judge": [
+      "20_Research/Papers/智能体/MAS-ProVe.md"
+    ],
+    "reward models": [
+      "20_Research/Papers/智能体/MAS-ProVe.md"
+    ],
+    "reasoning": [
+      "20_Research/Papers/智能体/MAS-ProVe.md",
+      "20_Research/Papers/智能体/MATA.md"
+    ],
+    "empirical study": [
+      "20_Research/Papers/智能体/MAS-ProVe.md"
+    ],
+    "mata": [
+      "20_Research/Papers/智能体/MATA.md"
+    ],
+    "tableqa": [
+      "20_Research/Papers/智能体/MATA.md"
+    ],
+    "llm-efficiency": [
+      "20_Research/Papers/智能体/MATA.md"
+    ],
+    "fine-tuned": [
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md"
+    ],
+    "evidence-based": [
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md"
+    ],
+    "bias-aware": [
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md"
+    ],
+    "medical-ai": [
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md"
+    ],
+    "llm-fine-tuning": [
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md"
+    ],
+    "evidence-retrieval": [
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md"
+    ],
+    "bias-detection": [
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md"
+    ],
+    "clinical-qa": [
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md"
+    ],
+    "a_multi-agent_framework_for_medical_ai": [
+      "20_Research/Papers/智能体/A_Multi-Agent_Framework_for_Medical_AI.md"
+    ],
+    "tracesir": [
+      "20_Research/Papers/智能体/TraceSIR.md"
+    ],
+    "agent": [
+      "20_Research/Papers/智能体/TraceSIR.md"
+    ],
+    "trace analysis": [
+      "20_Research/Papers/智能体/TraceSIR.md"
+    ],
+    "multi-agent system": [
+      "20_Research/Papers/智能体/TraceSIR.md"
+    ],
+    "debugging": [
+      "20_Research/Papers/智能体/TraceSIR.md"
+    ],
+    "root cause analysis": [
+      "20_Research/Papers/智能体/TraceSIR.md"
+    ],
+    "benchmark": [
+      "20_Research/Papers/智能体/TraceSIR.md"
+    ],
+    "report generation": [
+      "20_Research/Papers/智能体/TraceSIR.md"
+    ],
+    "agent primitives": [
+      "20_Research/Papers/智能体/Agent_Primitives.md"
+    ],
+    "multi-agent-systems": [
+      "20_Research/Papers/智能体/Agent_Primitives.md"
+    ],
+    "kv-cache": [
+      "20_Research/Papers/智能体/Agent_Primitives.md"
+    ],
+    "llm-agents": [
+      "20_Research/Papers/智能体/Agent_Primitives.md"
+    ],
+    "latent-communication": [
+      "20_Research/Papers/智能体/Agent_Primitives.md"
+    ],
+    "reusable-primitives": [
+      "20_Research/Papers/智能体/Agent_Primitives.md"
+    ],
+    "agent_primitives": [
+      "20_Research/Papers/智能体/Agent_Primitives.md"
+    ],
+    "index": [
+      "20_Research/Papers/大模型/Compact_Prompting/images/index.md"
+    ]
+  }
+}
